@@ -1,0 +1,4 @@
+Salin ISI folder ini (backend, frontend, README.md) ke folder swi Anda, pilih Replace/Timpa.
+JANGAN hapus backend\data\raw dan backend\artifacts. File bmkg_adm4.json Anda tidak diubah.
+Paket ini KUMULATIF: sudah termasuk semua pembaruan sebelumnya (ETA, kalibrasi, nowcast), jadi swi-update-2.zip tidak perlu dipasang.
+Setelah menyalin: pip install -r requirements.txt, lalu python -m ml.train.

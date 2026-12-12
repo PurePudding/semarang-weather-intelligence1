@@ -1,0 +1,19 @@
+{
+  "_catatan": "Isi kode adm4 (kelurahan/desa, format NN.NN.NN.NNNN) yang mewakili tiap kecamatan. Awalan Kota Semarang sepengetahuan saya 33.74 (verifikasi di data.bmkg.go.id). API BMKG per kelurahan, bukan per kecamatan. Biarkan null jika belum diisi.",
+  "banyumanik": "33.74.11.1001",
+  "candisari": "33.74.08.1001",
+  "gajahmungkur": "33.74.09.1001",
+  "gayamsari": "33.74.04.1001",
+  "genuk": "33.74.05.1001",
+  "gunungpati": "33.74.12.1001",
+  "mijen": "33.74.14.1001",
+  "ngaliyan": "33.74.15.1001",
+  "pedurungan": "33.74.06.1001",
+  "semarang-barat": "33.74.13.1001",
+  "semarang-selatan": "33.74.07.1001",
+  "semarang-tengah": "33.74.01.1001",
+  "semarang-timur": "33.74.03.1001",
+  "semarang-utara": "33.74.02.1001",
+  "tembalang": "33.74.10.1001",
+  "tugu": "33.74.16.1001"
+}

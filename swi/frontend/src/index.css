@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #14262b;
+  --color-muted: #5b6f74;
+  --color-fog: #eef3f2;
+  --color-line: #d3dfdd;
+  --color-sea: #2f6f8f;
+  --color-deep: #1d4e6b;
+  --color-warn: #8a5a00;
+  --color-warnbg: #fbf1d9;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+body { background: var(--color-fog); color: var(--color-ink); font-family: var(--font-sans); font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--color-sea); outline-offset: 2px; }
